@@ -8,7 +8,7 @@
 * On the Atom Console
     1. Open Atom.
     2. Press <kbd>Alt</kbd>+<kbd>Ctrl</kbd>+<kbd>I</kbd> (Windows/Linux) or <kbd>Alt</kbd>+<kbd>Cmd</kbd>+<kbd>I</kbd> (OSX)
-    3. Click on *"Console"* on the top of the window that appeared from the left.
+    3. Make sure *"Console"* is selected on the top of the window that appeared from the right.
     4. Run this command: `atom.config.set('linter-gcc.execPath', 'g++')`
 
     <details>
@@ -18,6 +18,7 @@
         ![Image that hints the step.](http://i.imgur.com/TJ5nIqg.png)
     </details>
 
+    5. Restart Atom.
 
 * **Follow the rest of the instructions for *your* OS.**
 
@@ -31,12 +32,7 @@
     Check out [this](http://goo.gl/GU6DBF) tutorial if that command did not work.
 
 # Linux
-* RHEL-based distros
-
-    Run: `sudo dnf install gcc gcc-c++`
-* Debian-based distros
-
-    Run: `sudo apt install gcc g++`
-* Arch-based distros
-
-    Run: `sudo pacman -S gcc`
+* Install the compiler:
+    * RHEL-based distros: `sudo dnf install gcc gcc-c++`
+    * Debian-based distros: `sudo apt install gcc g++`
+    * Arch-based distros: `sudo pacman -S gcc`
