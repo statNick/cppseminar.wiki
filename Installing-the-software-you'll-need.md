@@ -1,11 +1,11 @@
 # Everyone
-* Install [Atom](http://atom.io)
+* Install [Atom](http://atom.io).
 
-* On the Windows Command Line (cmd) or Terminal
+* On the Windows Command Line (cmd) or Terminal:
 
     After you've installed Atom run: `apm install gpp-compiler linter-gcc`
 
-* On the Atom Console
+* On the Atom Console:
     1. Open Atom.
     2. Press <kbd>Alt</kbd>+<kbd>Ctrl</kbd>+<kbd>I</kbd> (Windows/Linux) or <kbd>Alt</kbd>+<kbd>Cmd</kbd>+<kbd>I</kbd> (OSX)
     3. Make sure *"Console"* is selected on the top of the window that appeared from the right.
@@ -24,7 +24,7 @@
 
 # Windows
 * Install the [compiler](https://goo.gl/2IVVuH).
-* Install [Cygwin](https://cygwin.com/install.html) *(not the packages)*.
+* <s>Install [Cygwin](https://cygwin.com/install.html) *(not the packages)*.</s>
 
 # Mac OSX
 * Run (terminal): `xcode-select --install`
