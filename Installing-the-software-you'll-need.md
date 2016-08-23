@@ -1,5 +1,42 @@
+To begin, install [Atom](https://atom.io), the text editor we'll be using.
+
+# Windows
+* Install the [compiler](https://goo.gl/2IVVuH).
+* <s>Install [Cygwin](https://cygwin.com/install.html) *(not the packages)*.</s>
+
+# Mac OSX
+* Install Atom's Shell Commands.
+
+    <details>
+        <summary>
+            Hint
+        </summary>
+        ![Image that hints this step.](http://i.imgur.com/viTrmO6.png)
+    </details>
+
+* Install Homebrew by running:
+
+        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+* Install gcc by running `brew install gcc`
+* Copy the summary path from the installation of gcc.
+
+    <details>
+        <summary>
+            Hint
+        </summary>
+        ![Image that hints this step.](http://i.imgur.com/2Abv8RW.png)
+    </details>
+
+* Run `cd <paste the above here>/bin/; ln -s gcc-6 gcc;`
+
+# Linux
+* Install the compiler:
+    * RHEL-based distros: `sudo dnf install gcc gcc-c++`
+    * Debian-based distros: `sudo apt install gcc g++`
+    * Arch-based distros: `sudo pacman -S gcc`
+
 # Everyone
-* Install [Atom](http://atom.io).
 
 * On the Windows Command Line (cmd) or Terminal:
 
@@ -15,24 +52,9 @@
         <summary>
             Hint
         </summary>
-        ![Image that hints the step.](http://i.imgur.com/TJ5nIqg.png)
+        ![Image that hints this step.](http://i.imgur.com/TJ5nIqg.png)
     </details>
 
     5. Restart Atom.
 
 * **Follow the rest of the instructions for *your* OS.**
-
-# Windows
-* Install the [compiler](https://goo.gl/2IVVuH).
-* <s>Install [Cygwin](https://cygwin.com/install.html) *(not the packages)*.</s>
-
-# Mac OSX
-* Run (terminal): `xcode-select --install`
-
-    Check out [this](http://goo.gl/GU6DBF) tutorial if that command did not work.
-
-# Linux
-* Install the compiler:
-    * RHEL-based distros: `sudo dnf install gcc gcc-c++`
-    * Debian-based distros: `sudo apt install gcc g++`
-    * Arch-based distros: `sudo pacman -S gcc`
