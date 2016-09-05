@@ -2,7 +2,7 @@ To begin, install [Atom](https://atom.io), the text editor we'll be using.
 
 # Windows
 * Install the [compiler](https://goo.gl/2IVVuH).
-* <s>Install [Cygwin](https://cygwin.com/install.html) *(not the packages)*.</s>
+* Install [Cygwin](https://cygwin.com/install.html) *(no packages)*.
 
 # Mac OSX
 * Install Atom's Shell Commands.
