@@ -18,7 +18,7 @@ Then scroll to the instructions for your specific OS.
 
 * Install Homebrew by running:
 
-        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 * Install gcc by running `brew install gcc`
 * Copy the summary path from the installation of gcc.
