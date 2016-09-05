@@ -3,7 +3,7 @@ To begin, install [Atom](https://atom.io), the text editor we'll be using.
 # Windows
 * Install the [compiler](https://goo.gl/2IVVuH).
 * Install [Cygwin](https://cygwin.com/install.html) *(no packages)*.
-* **Follow [these instructions](#Everyone).**
+* **Follow [these instructions](#everyone).**
 
 # Mac OSX
 * Install Atom's Shell Commands.
@@ -30,14 +30,14 @@ To begin, install [Atom](https://atom.io), the text editor we'll be using.
     </details>
 
 * Run `cd <paste the above here>/bin/; ln -s gcc-6 gcc;`
-* **Follow [these instructions](#Everyone).**
+* **Follow [these instructions](#everyone).**
 
 # Linux
 * Install the compiler:
     * RHEL-based distros: `sudo dnf install gcc gcc-c++`
     * Debian-based distros: `sudo apt install gcc g++`
     * Arch-based distros: `sudo pacman -S gcc`
-* **Follow [these instructions](#Everyone).**
+* **Follow [these instructions](#everyone).**
 
 # Everyone
 
@@ -59,5 +59,3 @@ To begin, install [Atom](https://atom.io), the text editor we'll be using.
     </details>
 
     5. Restart Atom.
-
-* **Follow the rest of the instructions for *your* OS.**
