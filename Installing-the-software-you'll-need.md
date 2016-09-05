@@ -1,4 +1,5 @@
 To begin, install [Atom](https://atom.io), the text editor we'll be using.
+Then scroll to the instructions for your specific OS.
 
 # Windows
 * Install the [compiler](https://goo.gl/2IVVuH).
