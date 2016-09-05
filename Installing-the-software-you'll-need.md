@@ -15,6 +15,7 @@ Then scroll to the instructions for your specific OS.
         </summary>
         ![Image that hints this step.](http://i.imgur.com/viTrmO6.png)
     </details>
+* Run (terminal): `xcode-select --install`
 
 * Install Homebrew by running:
 
